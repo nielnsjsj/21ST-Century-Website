@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Protocols — Interactive Hyperpoem</title>
+    
+    <!-- External Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Link to Separate Stylesheet -->
+    <link rel="stylesheet" href="hyperpoetry.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        
+        <!-- Sidebar Navigation & Analytics -->
+        <aside class="panel">
+            <h2 class="sidebar-header">MIDNIGHT DRAFTS</h2>
+            <span class="sidebar-tag">v4.0 // ARCHIVAL SUITE</span>
+
+            <div class="graphic-container">
+                <svg class="vector-moon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="70" fill="url(#moonGlow)" opacity="0.15"/>
+                    <path d="M125 45C155 45 175 68 175 100C175 132 155 155 125 155C112 155 100 150 90 142C108 135 120 119 120 100C120 81 108 65 90 58C100 50 112 45 125 45Z" fill="url(#moonGrad)"/>
+                    <circle cx="65" cy="85" r="2" fill="#14b8a6"/>
+                    <circle cx="50" cy="120" r="1.5" fill="#8b5cf6"/>
+                    <circle cx="145" cy="130" r="2" fill="#f1f5f9"/>
+                    <defs>
+                        <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#8b5cf6"/>
+                            <stop offset="100%" stop-color="#070913" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#f1f5f9"/>
+                            <stop offset="50%" stop-color="#14b8a6"/>
+                            <stop offset="100%" stop-color="#8b5cf6"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+
+            <div class="metric-group">
+                <div class="metric-label">
+                    <span>ACADEMIC DEBIT</span>
+                    <span id="stressValue">62%</span>
+                </div>
+                <div class="meter-bar">
+                    <div class="meter-fill" id="stressMeter" style="width: 62%;"></div>
+                </div>
+
+                <div class="metric-label">
+                    <span>EVALUATION RISK</span>
+                    <span id="riskValue">LOW</span>
+                </div>
+                <div class="meter-bar">
+                    <div class="meter-fill" id="riskMeter" style="width: 25%; background: var(--accent-teal);"></div>
+                </div>
+            </div>
+
+            <p class="sidebar-description">
+                An interactive exploration into student ambition, delegation, and the persistent weight of critique.
+            </p>
+        </aside>
+
+        <!-- Main Narrative Workspace -->
+        <main class="panel workspace">
+            <div>
+                <div class="status-bar">
+                    <div class="status-indicator">
+                        <span class="dot"></span>
+                        <span id="nodeStatus">NODE 01 // DRAFT_INITIALIZATION</span>
+                    </div>
+                    <span>SYSTEM: ACTIVE</span>
+                </div>
+
+                <div id="narrativeContainer" class="content-area">
+                    <!-- Scene 1 -->
+                    <div id="scene1">
+                        <p class="stanza">
+                            The monitor burns a pale blue glow into the dark room. 
+                            You sit before <span class="code-term">[Draft_Final_v4.docx]</span>, negotiating sleep against deadlines, 
+                            balancing the ledger of your youth.
+                        </p>
+                        <p class="stanza">
+                            Every paragraph is built to withstand an invisible jury. You refine the 
+                            <span class="highlight-word" data-note="The structure built to shield against external critique.">rubric</span>, 
+                            format the headers, and delegate responsibilities so precisely that no one can question your capability.
+                        </p>
+                        <p class="stanza">
+                            The cursor blinks in cadence with your pulse.
+                        </p>
+                    </div>
+
+                    <!-- Scene 2A (Exhaustion Path) -->
+                    <div id="scene2A" class="hidden">
+                        <p class="stanza">
+                            Exhaustion settles into your shoulders. You carry the weight of leadership, 
+                            the delegated agendas, and the expectations of a podium you never explicitly requested.
+                        </p>
+                        <div class="italic-thought">
+                            "What if they find a flaw in the logic? What if this effort is read as insufficient?"
+                        </div>
+                        <p class="stanza">
+                            Fear sits beside you like a silent editor, hovering over every sentence, 
+                            threatening to delete your confidence before anyone else can grade it.
+                        </p>
+                    </div>
+
+                    <!-- Scene 2B (Perfectionism Path) -->
+                    <div id="scene2B" class="hidden">
+                        <p class="stanza">
+                            You push past the fatigue. You double-check every citation, align every margin, 
+                            and harden your work into an impenetrable armor of achievements.
+                        </p>
+                        <p class="stanza">
+                            You refuse to leave room for error, because vulnerability feels like an exposure 
+                            you cannot afford in the hallways tomorrow.
+                        </p>
+                    </div>
+
+                    <!-- Scene 3 (Resolution) -->
+                    <div id="scene3" class="hidden">
+                        <p class="stanza">
+                            You step back and look beyond the glass. Outside, the 
+                            <span class="highlight-word" data-note="Serene, solitary, unbothered by external evaluation.">moon</span> 
+                            hangs quiet and complete in the night sky.
+                        </p>
+                        <p class="stanza">
+                            It does not hide its shadowed phases, nor does it seek approval from the surrounding stars. 
+                            It simply exists, whole and romantic in its quiet grace.
+                        </p>
+                        <p class="stanza">
+                            The true achievement was never an error-free document. 
+                            It was the quiet courage to learn, to endure, and to press <span class="code-term">[SAVE]</span> regardless.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Decision Controls -->
+            <div>
+                <div class="controls" id="controlBox">
+                    <button class="btn btn-primary" onclick="choosePath('A')">&gt;&gt;&gt; [Acknowledge Exhaustion]</button>
+                    <button class="btn" onclick="choosePath('B')">&gt;&gt;&gt; [Push For Perfection]</button>
+                </div>
+
+                <div class="annotation-footer" id="annotationBox">
+                    💡 Click on underlined hyper-keywords or choose a path to progress.
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Scripting -->
+    <script>
+        // DOM References
+        const stressMeter = document.getElementById('stressMeter');
+        const stressValue = document.getElementById('stressValue');
+        const riskMeter = document.getElementById('riskMeter');
+        const riskValue = document.getElementById('riskValue');
+        const nodeStatus = document.getElementById('nodeStatus');
+        const controlBox = document.getElementById('controlBox');
+        const annotationBox = document.getElementById('annotationBox');
+
+        let currentStep = 1;
+
+        function choosePath(choice) {
+            if (currentStep === 1) {
+                document.getElementById('scene1').classList.add('hidden');
+                
+                if (choice === 'A') {
+                    document.getElementById('scene2A').classList.remove('hidden');
+                    stressMeter.style.width = '88%';
+                    stressValue.innerText = '88%';
+                    riskMeter.style.width = '45%';
+                    riskValue.innerText = 'MODERATE';
+                    nodeStatus.innerText = 'NODE 02 // VULNERABILITY_ANALYSIS';
+                } else {
+                    document.getElementById('scene2B').classList.remove('hidden');
+                    stressMeter.style.width = '75%';
+                    stressValue.innerText = '75%';
+                    riskMeter.style.width = '80%';
+                    riskMeter.style.background = 'var(--accent-pink)';
+                    riskValue.innerText = 'ELEVATED';
+                    nodeStatus.innerText = 'NODE 02 // DEFENSIVE_PERFECTION';
+                }
+
+                controlBox.innerHTML = `
+                    <button class="btn btn-primary" onclick="goToResolution()">&gt;&gt;&gt; [Step Away & Look Outside]</button>
+                `;
+                currentStep = 2;
+            }
+        }
+
+        function goToResolution() {
+            document.getElementById('scene2A').classList.add('hidden');
+            document.getElementById('scene2B').classList.add('hidden');
+            document.getElementById('scene3').classList.remove('hidden');
+
+            stressMeter.style.width = '20%';
+            stressValue.innerText = '20%';
+            riskMeter.style.width = '10%';
+            riskMeter.style.background = 'var(--accent-teal)';
+            riskValue.innerText = 'RESOLVED';
+            nodeStatus.innerText = 'NODE 03 // LUNAR_REFRAME';
+
+            controlBox.innerHTML = `
+                <button class="btn" onclick="resetPoem()">↺ [Re-initialize Session]</button>
+            `;
+            annotationBox.innerHTML = '✨ Session complete. The document is saved.';
+        }
+
+        function resetPoem() {
+            document.getElementById('scene3').classList.add('hidden');
+            document.getElementById('scene1').classList.remove('hidden');
+            
+            stressMeter.style.width = '62%';
+            stressValue.innerText = '62%';
+            riskMeter.style.width = '25%';
+            riskMeter.style.background = 'var(--accent-teal)';
+            riskValue.innerText = 'LOW';
+            nodeStatus.innerText = 'NODE 01 // DRAFT_INITIALIZATION';
+
+            controlBox.innerHTML = `
+                <button class="btn btn-primary" onclick="choosePath('A')">&gt;&gt;&gt; [Acknowledge Exhaustion]</button>
+                <button class="btn" onclick="choosePath('B')">&gt;&gt;&gt; [Push For Perfection]</button>
+            `;
+            annotationBox.innerHTML = '💡 Click on underlined hyper-keywords or choose a path to progress.';
+            currentStep = 1;
+        }
+
+        // Hyper-keyword interaction listener
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('highlight-word')) {
+                const note = e.target.getAttribute('data-note');
+                annotationBox.innerHTML = `🔍 <strong>${e.target.innerText}:</strong> ${note}`;
+            }
+        });
+    </script>
+</body>
+</html>
